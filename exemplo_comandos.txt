@@ -1,0 +1,22 @@
+
+jardim 10 10
+
+
+planta aa c
+planta ab r
+planta ac e
+
+avanca 3
+
+
+lplantas
+
+grava teste1
+
+
+avanca 5
+
+recupera teste1
+
+
+render
